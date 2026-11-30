@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "name": "hdl",
+  "description": "FP-RISC hardware description, simulation and Verilog library",
+  "versions": {
+    "0.1.0": {
+      "url": "hdl-0.1.0.tar.gz",
+      "sha256": "dead8a4e0c3a4c50d01dc3224fdf97885a69a2d5da4fcd94d6144fe63d87908c",
+      "entry": "hdl.fpr",
+      "min_fpr": "0.18.0",
+      "deps": {}
+    }
+  }
+}
