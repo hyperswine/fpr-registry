@@ -9,6 +9,13 @@
       "entry": "hdl.fpr",
       "min_fpr": "0.18.0",
       "deps": {}
+    },
+    "0.1.1": {
+      "url": "hdl-0.1.1.tar.gz",
+      "sha256": "bac37c5fbd6317d2368e133a0980256449965ada4ccce497e89294c1d7f17032",
+      "entry": "hdl.fpr",
+      "min_fpr": "0.18.0",
+      "deps": {}
     }
   }
 }
