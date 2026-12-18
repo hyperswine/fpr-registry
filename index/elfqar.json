@@ -9,6 +9,13 @@
       "entry": "elfqar.fpr",
       "min_fpr": "0.18.0",
       "deps": {}
+    },
+    "0.2.0": {
+      "url": "https://github.com/hyperswine/elfqar/releases/download/v0.2.0/elfqar-0.2.0.tar.gz",
+      "sha256": "01c825dc3a8a7625086c0ae26dca3c28fbdbec67dd4dd04baef2e2b549e527bc",
+      "entry": "elfqar.fpr",
+      "min_fpr": "0.24.0-dev",
+      "deps": {}
     }
   }
 }
